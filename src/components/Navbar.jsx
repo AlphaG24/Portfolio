@@ -20,7 +20,7 @@ export default function Navbar() {
           className="inline-flex items-center gap-2.5 font-tall text-xl tracking-wider text-white hover:text-[#A1A1AA] transition-colors"
           aria-label="Back to top"
         >
-          <img src="/favicon.svg" alt="" className="w-7 h-7 rounded-lg" />
+          <img src="/favicon.svg" alt="" className="w-8 h-8 object-contain" />
           <span>{PROFILE.firstName}</span>
         </a>
 

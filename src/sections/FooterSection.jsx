@@ -62,8 +62,8 @@ export default function FooterSection() {
           </div>
         </div>
 
-        {/* Full-width spaced RAGHAV with live-panning 3D card wallpaper inside each letter */}
-        <div className="pt-8 w-full flex items-center justify-between select-none overflow-hidden">
+        {/* Full-width spaced & widened RAGHAV with live-panning 3D card wallpaper */}
+        <div className="pt-8 w-full flex items-center justify-between select-none overflow-hidden px-2 sm:px-4">
           {LETTER_CARDS.map((item, idx) => (
             <span
               key={`${item.char}-${idx}`}
@@ -77,8 +77,10 @@ export default function FooterSection() {
                 backgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
                 color: 'transparent',
+                transform: 'scaleX(1.38)',
+                transformOrigin: 'center',
               }}
-              className="font-tall text-[clamp(4.5rem,18vw,15rem)] leading-[0.82] uppercase"
+              className="inline-block font-tall text-[clamp(4.25rem,17vw,14rem)] leading-[0.82] uppercase"
             >
               {item.char}
             </span>
