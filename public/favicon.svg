@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="r-grad" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E4E4E7" />
+      <stop offset="100%" stop-color="#A1A1AA" />
+    </linearGradient>
+    <linearGradient id="r-accent" x1="36" y1="34" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4D8D" />
+      <stop offset="50%" stop-color="#9B6BFF" />
+      <stop offset="100%" stop-color="#2EC5FF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian architectural squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#09090D" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+
+  <!-- Architectural R Monogram: vertical stem + cantilevered bowl -->
+  <path
+    d="M19 48V16H35.5C41.8 16 46 19.8 46 25.4C46 30.8 42 34.4 36 34.8H26.5"
+    stroke="url(#r-grad)"
+    stroke-width="6.5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Dynamic diagonal leg in signature aurora gradient -->
+  <path
+    d="M32.5 34.5L46.5 48"
+    stroke="url(#r-accent)"
+    stroke-width="6.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Precision node dot -->
+  <circle cx="19" cy="16" r="3.2" fill="#FF4D8D" />
+</svg>

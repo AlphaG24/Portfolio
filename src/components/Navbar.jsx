@@ -17,10 +17,11 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
         <a
           href="#hero"
-          className="font-tall text-xl tracking-wider text-white hover:text-[#A1A1AA] transition-colors"
+          className="inline-flex items-center gap-2.5 font-tall text-xl tracking-wider text-white hover:text-[#A1A1AA] transition-colors"
           aria-label="Back to top"
         >
-          {PROFILE.firstName}
+          <img src="/favicon.svg" alt="" className="w-7 h-7 rounded-lg" />
+          <span>{PROFILE.firstName}</span>
         </a>
 
         {/* Desktop Nav */}
